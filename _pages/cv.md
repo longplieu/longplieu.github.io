@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "Curriculum Vitae"
-permalink: /cv/
+permalink: /curriculum Vitae/
 author_profile: true
 
 ---
